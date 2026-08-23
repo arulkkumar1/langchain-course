@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: ingestion.py",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/ingestion.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYDEVD_USE_SYS_MONITORING": "0",
+        "PYDEVD_USE_CYTHON": "NO"
+      }
+    },
+    {
+      "name": "Python: Attach to debugpy (5678)",
+      "type": "debugpy",
+      "request": "attach",
+      "connect": {
+        "host": "localhost",
+        "port": 5678
+      },
+      "justMyCode": true
+    }
+  ]
+}
